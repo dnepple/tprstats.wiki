@@ -1,5 +1,7 @@
 ## Wiki Guide
 - [[Home]]
+
+### Usage
 - [[Using tprstats]]
 
 ### Install
