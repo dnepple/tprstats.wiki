@@ -1,4 +1,4 @@
-### Guide
+## Guide
 - [[Home]]
 - [[Using tprstats]]
 - [[Installing R and RStudio]]
