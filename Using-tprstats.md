@@ -9,6 +9,6 @@ To use the tprstats package, you will need to load the package in RStudio. You m
     - ```library(tprstats)```
 
 ### Documentation
-To access the documentation for any function in the tprstats package, type a `?` in the console following by the functions name. For example, you can access the documentation for the tprstats command summaryH by entering the following in the console: `?summaryH`
+To access the documentation for any function in the tprstats package, type a `?` in the console followed by the functions name. For example, you can access the documentation for the tprstats command summaryH by entering the following in the console: `?summaryH`
 
 NOTE: The tprstats package must be loaded for the help documentation to work.
