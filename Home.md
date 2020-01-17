@@ -6,4 +6,7 @@ For students without R and RStudio installed, you should follow these instructio
 - [[Install and Update tprstats]]
 
 ## Update
-F
+For students with R and RStudio already installed, you should follow these instructions in order to update R, RStudio and the tprstats package.
+- [[Update R and RStudio]]
+- [[Install and Update tprstats]]
+- [[Update R Packages]]
