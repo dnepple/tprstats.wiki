@@ -3,11 +3,11 @@ To use the tprstats package, you will need to load the package in RStudio. You m
 
 - **Recommended:** This setup command loads the tprstats library along with additional packages used in your coursework. 
 
-    - ```tprstats::setup()```
+    - `tprstats::setup()`
 
 - This command will load _only_ the tprstats package:
 
-    - ```library(tprstats)```
+    - `library(tprstats)`
 
 ### Documentation
 To access the documentation for any function in the tprstats package, type a `?` in the console followed by the functions name. For example, you can access the documentation for the tprstats command summaryH by entering the following in the console: `?summaryH`
