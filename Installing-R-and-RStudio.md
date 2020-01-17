@@ -1,5 +1,3 @@
-# Installing R and RStudio
-
 Use these instructions only if you have not previously installed R and RStudio. To update R and RStudio, see the [[update instructions|Updating R and RStudio]].
 
 ## Download and Install R 
