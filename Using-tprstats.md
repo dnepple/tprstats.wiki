@@ -2,9 +2,7 @@ To use the tprstats package, you will need to load the package in RStudio. You m
 
 - **Recommended:** This setup command loads the tprstats library along with additional packages used in your coursework. 
 
-    - ```tprstats::setup()```
-
-\
+    - ```tprstats::setup()```\
 
 - This command will load _only_ the tprstats package:
 
