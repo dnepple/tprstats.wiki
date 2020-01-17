@@ -3,10 +3,10 @@ Be aware that this process may take some time depending on what packages need to
 If, at any point, you are asked: Do you want to install from sources the package which needs compilation? Type no.
 
 1. `install.packages("devtools")`
-    - The console will read `DONE (devtools)` when finished.
+    - The console will read DONE (devtools) when finished.
 2. `devtools::install_github("dnepple/tprstats")`
     - If asked: These packages have more recent versions available. Which would you like to update? Type **3**.
-    - The console will read `DONE (tprstats)` when finished.
+    - The console will read DONE (tprstats) when finished.
 3. `tprstats::setup()`
 
 ### Troubleshooting
