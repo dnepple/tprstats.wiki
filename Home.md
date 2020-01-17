@@ -1,5 +1,9 @@
 Welcome to the tprstats wiki guide! Here you can find useful information on R, RStudio and the tprstats package.
 
+## Usage
+Information on how to use the tprstats package can be found here:
+- [[Using tprstats]]
+
 ## Install
 For students without R and RStudio installed, you should follow these instructions to install R, RStudio and the tprstats package.
 1. [[Install R and RStudio]]
