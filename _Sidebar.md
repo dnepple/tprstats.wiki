@@ -4,4 +4,4 @@
 - [[Install R and RStudio]]
 - [[Update R and RStudio]]
 - [[Install and Update tprstats]]
-- [[Update Packages]]
+- [[Update R Packages]]
