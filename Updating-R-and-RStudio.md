@@ -1,5 +1,3 @@
-# Updating R and RStudio
-
 Use these instructions only if you already have R and RStudio installed. If you are installing R and RStudio for the first time, see the [[installation instructions|Installing R and RStudio]].
 
 ## Updating R on a Mac
