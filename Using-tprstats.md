@@ -4,6 +4,7 @@ To use the tprstats package, you will need to load the package in RStudio. You m
 
     - ```tprstats::setup()```
 
+\
 
 - This command will load _only_ the tprstats package:
 
