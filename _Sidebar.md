@@ -3,5 +3,5 @@
 - [[Using tprstats]]
 - [[Installing R and RStudio]]
 - [[Updating R and RStudio]]
-- [[Installing and Updating the tprstats Package]]
+- [[Install and Update tprstats]]
 - [[Updating Packages]]
