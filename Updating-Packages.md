@@ -15,4 +15,4 @@ MANUALLY enter the following command in the RStudio Console (if you copy-and-pas
 
 ```update.packages(ask=False)```
 
-This command in the console will update all R packages. ask=FALSEprevents R from asking permission to update each and every package.
+This command will update all R packages. `ask=FALSE` prevents R from asking permission to update each and every package.
