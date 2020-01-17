@@ -1,9 +1,9 @@
-Use these instructions only if you already have R and RStudio installed. If you are installing R and RStudio for the first time, see the [[installation instructions|Installing R and RStudio]].
+Use these instructions only if you already have R and RStudio installed. If you are installing R and RStudio for the first time, see the [[installation instructions|Install R and RStudio]].
 
 ## Updating R on a Mac
 To update R on a Mac:
 1. Close RStudio.
-2. Go to [https://https/cran.r-project.org/bin/macosx/](https://https/cran.r-project.org/bin/macosx/)
+2. Go to [https/cran.r-project.org/bin/macosx/](https/cran.r-project.org/bin/macosx/)
 3. Download the Latest Release.
 4. Double-click the download file andfollow the onscreen instructions to complete installation.
 
