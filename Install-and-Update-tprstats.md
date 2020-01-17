@@ -1,6 +1,6 @@
 The steps are the same for installing and updating the tprstats package. **Manually** enter the following commands in the RStudio Console (if you copy-and-paste these commands, you’ll likely get an error message):
 
-> If, at any point, you are asked: Do you want to install from sources the package which needs compilation? Type no.
+If, at any point, you are asked: Do you want to install from sources the package which needs compilation? Type no.
 
 1. ```install.packages("devtools")```
 
