@@ -10,8 +10,8 @@ If, at any point, you are asked: Do you want to install from sources the package
 3. `tprstats::setup()`
 
 ### Troubleshooting
-You may get an error message indicating a package failed to install: `Error tprstats could not be installed because 'car' failed to install.` When a package, such as 'car', fails to install, you can fix the problem by installing the package separately. The following command will install the car package, but you can use this install any package.
+You may get an error message indicating a package failed to install: `Error tprstats could not be installed because 'car' failed to install.` 
 
-`install.packages("car")`
+When a package, such as 'car', fails to install, you can fix the problem by installing the package separately. The following command will install the car package, but you can use this to install any package: `install.packages("car")`
 
 After installing any missing packages, you should be able to successfully rerun the install commands listed above. 
