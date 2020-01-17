@@ -5,7 +5,7 @@ You can update R packages from CRAN by using the RStudio menu or the RStudio Con
 ## Update Packages Using RStudio
 1. In the menu, click **Tools>Check for Package Updates...**
 2. Click **Select All**.
-3. Click Install Updates.
+3. Click **Install Updates**.
 
 You can also use **Tools>Check for Package Updates...** to update packages individually.
 
