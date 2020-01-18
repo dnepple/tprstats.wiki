@@ -5,15 +5,15 @@ To update R on a Mac:
 1. Close RStudio.
 2. Go to [https://cran.rstudio.com/bin/macosx/](https://cran.rstudio.com/bin/macosx/)
 3. Download the Latest Release.
-4. Double-click the download file andfollow the onscreen instructions to complete installation.
+4. Double-click the download file and follow the onscreen instructions to complete installation.
 
 ## Updating R on Windows
 To update R on Windows, you will use the installR package. You will only need to install this package once. If you already have installr installed, you can skip to step 2.
 
 > Depending on your firewall setup, you may need to grant R access to the internet.
 
-1. Restart R by clicking **Session>Restart R...** in the menu.
-2. To install the installr package, enter the following command in the Console: `install.packages("installr")`
+1. To install the installr package, enter the following command in the Console: `install.packages("installr")`
+2. Restart R by clicking **Session>Restart R...** in the menu.
 3. To update R, enter the following command in the Console: `installr::updateR()`
 4. Answer the on-screen instructions as follows:
     1. There is a new version of R for to download! Click ok.
@@ -33,5 +33,5 @@ To update RStudio on Windows or Mac:
 2. In the menu, click **Help>Check for Updates...**
 3. Click **Quit and Download**. This will quit RStudio and open a download link in your web browser. 
 4. Click **Download** under “RStudio Desktop Open Source License Free.” 
-5. 5. Click **Download RStudio** and save the download file. It should recognize and recommend the correct download file for your computer system (e.g., Windows, Mac, etc.)
+5. Click **Download RStudio** and save the download file. It should recognize and recommend the correct download file for your computer system (e.g., Windows, Mac, etc.)
 6. Double-click the download file and follow the onscreen instructions to complete the installation. 
