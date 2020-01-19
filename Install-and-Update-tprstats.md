@@ -1,6 +1,6 @@
-Be aware that this process may take some time depending on what packages need to be installed or updated. _Manually_ enter the following commands in the RStudio Console (if you copy-and-paste these commands, you’ll likely get an error message).
+To install and update the tprsats package, _manually_ enter the following commands in the RStudio Console (if you copy-and-paste these commands, you’ll likely get an error message). This process may take some time depending on what packages need to be installed or updated.
 
-If, at any point, you are asked: Do you want to install from sources the package which needs compilation? Type no.
+> **Note** If you are asked: Do you want to install from sources the package which needs compilation? Type no.
 
 1. `install.packages("devtools")`
     - The console will read DONE (devtools) when finished.
@@ -12,6 +12,8 @@ If, at any point, you are asked: Do you want to install from sources the package
 ### Troubleshooting
 You may get an error message indicating a package failed to install: `Error tprstats could not be installed because 'car' failed to install.` 
 
-Solution: When a package, such as 'car', fails to install, you can fix the problem by installing the package separately. The following command will install the car package, but you can use this to install any package: `install.packages("car")`
+**Solution:** Use the `install.packages()` command to install packages individually. When using the command, make sure to _use quotes_ when entering the name of the package. Here is an example of how to install the car package: 
+
+`install.packages("car")`
 
 After installing any missing packages, you should be able to successfully rerun the install commands listed above. 
