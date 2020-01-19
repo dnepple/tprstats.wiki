@@ -10,5 +10,6 @@
 
 ### Update
 - [[Update R and RStudio]]
-- [[Install and Update tprstats]]
 - [[Update R Packages]]
+- [[Install and Update tprstats]]
+
