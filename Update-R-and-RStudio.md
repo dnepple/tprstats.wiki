@@ -8,24 +8,26 @@ To update R on a Mac:
 4. Double-click the download file and follow the onscreen instructions to complete installation.
 
 ## Updating R on Windows
-To update R on Windows, you will use the installR package. You will only need to install this package once. If you already have installr installed, you can skip to step 2.
+To update R on Windows, you will use the installR package.
 
 > Depending on your firewall setup, you may need to grant R access to the internet.
 
-1. To install the installr package, enter the following command in the Console: `install.packages("installr")`
-2. Restart R by clicking **Session>Restart R...** in the menu.
-3. To update R, enter the following command in the Console: `installr::updateR()`
+1. Restart R by clicking **Session>Restart R...** in the menu. 
+2. To install (or update) the installr package, enter the following command in the Console:<br/>
+`install.packages("installr")`
+3. To update R, enter the following command in the Console:<br/>
+`installr::updateR()`
 4. Answer the on-screen instructions as follows:
-    1. There is a new version of R for to download! Click ok.
-    2. Do you want to use the Rgui? Click no.
-    3. Do you wish to see the NEWS regarding this new version of R? Click No.
-    4. Do you wish to install the latest version of R? Click Yes.
-    5. Select the Language to use during the installation: English. Click ok.
-    6. Do you wish to copy your packages from the older version of R to the newer version of R? Click Yes.
-    7. Once your packages are copied to the new R, do you wish to KEEP the packages from the library in the OLD R installation? No
-    8. Do you wish to copy your ‘Rprofile.site’ from the older version of R to the newer version of R? Click Yes.
-    9. Do you wish to update your packages in the newly installed R? Click yes.
-    10. Do you wish to quit R (your workspace will not be saved)? Click no.
+    1. There is a new version of R for to download! **Ok**.
+    2. Do you want to use the Rgui? **No**.
+    3. Do you wish to see the NEWS regarding this new version of R? **No**.
+    4. Do you wish to install the latest version of R? **Yes**.
+    5. Select the Language to use during the installation: English. **Ok**.
+    6. Do you wish to copy your packages from the older version of R to the newer version of R? **Yes**.
+    7. Once your packages are copied to the new R, do you wish to KEEP the packages from the library in the OLD R installation? **No**.
+    8. Do you wish to copy your ‘Rprofile.site’ from the older version of R to the newer version of R? **Yes**.
+    9. Do you wish to update your packages in the newly installed R? **Yes**.
+    10. Do you wish to quit R (your workspace will not be saved)? **Yes**.
 
 ## Updating RStudio
 To update RStudio on Windows or Mac: 
