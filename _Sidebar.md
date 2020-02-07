@@ -3,6 +3,7 @@
 
 ### Usage
 - [[Using tprstats]]
+- [[Package Documentation]]
 
 ### Install
 - [[Install R and RStudio]]
