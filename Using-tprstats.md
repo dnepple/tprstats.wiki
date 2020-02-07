@@ -8,8 +8,3 @@ To use the tprstats package, you will need to load the package in RStudio. You m
 - This command will load _only_ the tprstats package:
 
     - `library(tprstats)`
-
-### Documentation
-To access the documentation for the tprstats package, use the help command as follows:
-
-`help(package = tprstats)`
