@@ -10,10 +10,4 @@ To install and update the tprsats package, _manually_ enter the following comman
 3. `tprstats::setup()`
 
 ### Troubleshooting
-You may get an error message indicating a package failed to install: `Error tprstats could not be installed because 'car' failed to install.` 
-
-**Solution:** Use the `install.packages()` command to install packages individually. When using the command, make sure to _use quotes_ when entering the name of the package. Here is an example of how to install the car package: 
-
-`install.packages("car")`
-
-After installing any missing packages, you should be able to successfully rerun the install commands listed above. 
+If you encounter any errors, make sure all other R packages are up to date. Go to the [[Update R Packages]] page to learn more. You should now be able to update tprstats using the steps listed above. 
