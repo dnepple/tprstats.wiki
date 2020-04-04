@@ -1,6 +1,8 @@
 Use these instructions only if you have not previously installed R and RStudio. To update R and RStudio, see the [[update instructions|Update R and RStudio]].
 
-**Important:** Do not install R or RStudio to a cloud storage file, such as OneDrive, Google Drive or Box.
+**Important:** 
+- **Do not** install R or RStudio on a Virtual Machine.
+- **Do not** install R or RStudio to a cloud storage file, such as OneDrive, Google Drive or Box.
 
 ## Download and Install R
 In your web browser, go to [https://cran.rstudio.com/](https://cran.rstudio.com/)
