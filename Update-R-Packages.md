@@ -13,6 +13,6 @@ You can also use **Tools>Check for Package Updates...** to update packages indiv
 
 _Manually_ enter the following command in the RStudio Console (if you copy-and-paste these commands, you’ll get an error message): 
 
-```update.packages(ask=False)```
+```update.packages(ask=FALSE)```
 
 This command will update all R packages. `ask=FALSE` prevents R from asking permission to update each and every package.
