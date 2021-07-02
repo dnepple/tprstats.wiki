@@ -1,6 +1,10 @@
-Use the `help()` function and `?` help operator in R to access the tprstats documentation. 
-- To access the documentation for the entire package:
-  - `help(package = tprstats)`
-- To access the documentation for individual tprstats functions, load the package and run either:
-  - `help("function")`
-  - `?function`
+These instructions cover how to access an R package's documentation. A package's documentation provides valuable information about how to use a package's functions. You can access the documentation via the R Console or via the RStudio Menu. 
+
+> Note: You must install and load a package before accessing its documentation. 
+
+| Console Command | Description   |
+| ------------- | ------------- |
+| `help(package = tprstats)`  | Access the documentation for an entire package. |
+| `help("functionName")` | Access the documentation for the function _functionName_.  |
+
+To access the documentation via the Help Menu, go to **Menu > Help > Search R Help**.
