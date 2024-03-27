@@ -14,3 +14,5 @@
 - [[Update R Packages]]
 - [[Install and Update tprstats]]
 
+### Additional Troubleshooting
+- [[Known Issues and Solutions]]
