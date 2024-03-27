@@ -16,5 +16,6 @@ For students with R and RStudio already installed, you should follow these instr
 2. [[Update R Packages]]
 3. [[Install and Update tprstats]]
 
-## [[Known Issues and Solutions]]
+## Additional Troubleshooting
+[[Known Issues and Solutions]]
 
