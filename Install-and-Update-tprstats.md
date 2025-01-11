@@ -10,7 +10,9 @@ To install and update the tprsats package, _manually_ enter the following comman
 3. `tprstats::setup()`
 
 ### Troubleshooting
-If you encounter any errors, please try the following. 
+If you encounter any errors, please try the following first. 
 
 * Restart R. You can restart R from the RStudio menu by selecting Session > Restart R.
 * Update your existing packages. Go to the [[Update R Packages]] page to learn more. 
+
+If this does not help, please check [[Known Issues and Solutions]].
