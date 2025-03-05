@@ -1,18 +1,18 @@
-To install and update the tprsats package, _manually_ enter the following commands in the RStudio Console (if you copy-and-paste these commands, you’ll likely get an error message). This process may take some time depending on what packages need to be installed or updated.
+To install tprsats and other package, we recommend using [Pak](https://pak.r-lib.org/). Pak is a modern alternative to R's `install.packages()`. Pak allows parallel downloads, making it much faster than `install.packages()`. It also includes a dependency resolver that makes it safer and less error prone.
+
+The installation instructions for Pak can be found [here](https://pak.r-lib.org/index.html#arrow_down-installation ). Installing the Pak binary from GitHub is generally recommended. If you do not install from GitHub, you may have to go through the additional steps of installing a C Compiler.
+
+After installing Pak, you can install the tprstats package and other course packages by entering the following command in the R Console:
+
+`pak::pkg_install("dnepple/tprstats@pak", dependencies=TRUE)` 
+
 
 > **Note** If you are asked: Do you want to install from sources the package which needs compilation? Type no.
 
-1. `install.packages("remotes")`
-    - The console will read DONE (remotes) when finished.
-2. `remotes::install_github("dnepple/tprstats@*release")`
-    - If asked: These packages have more recent versions available. Which would you like to update? Type **2** to update CRAN packages.
-    - The console will read DONE (tprstats) when finished.
-3. `tprstats::setup()`
 
 ### Troubleshooting
-If you encounter any errors, please try the following first. 
+If you encounter any errors, please try the following. 
 
 * Restart R. You can restart R from the RStudio menu by selecting Session > Restart R.
-* Update your existing packages. Go to the [[Update R Packages]] page to learn more. 
 
 If this does not help, please check [[Known Issues and Solutions]].
